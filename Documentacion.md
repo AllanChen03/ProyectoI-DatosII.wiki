@@ -21,6 +21,8 @@ Se desarrolla el proyecto con el lenguaje C++, ya que es un lenguaje orientado a
 
 ***
 
-**Protocolo de comunicación entre cliente y servidor
+**Protocolo de comunicación entre cliente y servidor**
+
+![](https://github.com/AllanChen03/ProyectoI-DatosII/blob/main/ProtocoloSocket.png)
 
 ***
