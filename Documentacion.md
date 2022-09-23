@@ -23,6 +23,10 @@ Se desarrolla el proyecto con el lenguaje C++, ya que es un lenguaje orientado a
 
 **Protocolo de comunicación entre cliente y servidor**
 
+Para la conexión entre el Cliente-Servidor, se utilizan funciones que nos brinda la librería sockets para el lenguaje de C++. Primero se define un puerto y se utiliza la función bind para vincular el puerto con la dirección IP, luego se usa la función listen para que el servidor este escuchando a un cliente, por ultimo el servidor acepta al cliente e inicia la conexión.
+
+Para el protocolo de comunicación, el servidor una vez iniciado va a escuchar hasta que el cliente le envié la imagen y el filtro que se desea, luego va a leer la información para comunicarse con los APIS y poder cambiarle el filtro a la imagen. Mientras este proceso se lleva a cabo, el cliente va a escuchar al servidor hasta que le devuelvan la imagen con el filtro aplicado. Únicamente se van a enviar valores como strings, enteros o matrices.
+
 ![](https://github.com/AllanChen03/ProyectoI-DatosII/blob/main/ProtocoloSocket.png)
 
 ***
