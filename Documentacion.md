@@ -11,6 +11,10 @@ Para el presente proyecto, se implementa una arquitectura cliente-servidor media
 
 Se desarrolla el proyecto con el lenguaje C++, ya que es un lenguaje orientado a objetos y nos permite el manejo de memoria. Además, para el almacenamiento de datos y manejo de memoria se implementan estructuras de datos como matrices y punteros. Se utiliza GitHub para el control de versiones de código y Azure DevOps para tener una mejor organización y una mayor facilidad a la hora de trabajar en grupo. 
 
+En el proceso de desarrollo del proyecto, se ponen a prueba cada API para cambiar el filtro por separado, se utilizan las pruebas unitarias para probar cada método y poder asegurarnos que el código funciona perfectamente y retorna los valores deseados. Para implementar las pruebas unitarias se utiliza la librería de Google test.
+
+Los filtros se implementaron en base a formulas brindadas por el profesor, se utilizan las librerías opencv y cmake para segmentar las imágenes, además que nos permite manipular y acceder a la información la imagen. Esto ultimo es muy importante, ya que para modificar las imágenes tenemos que utilizar cada pixel de la imagen y sus valores RGB.
+
 ***
 
 **Diagrama de Clases**
