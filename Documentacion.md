@@ -19,6 +19,10 @@ Los filtros se implementaron en base a formulas brindadas por el profesor, se ut
 
 **Diagrama de Clases**
 
+El diagrama de clases, precenta un cliente, servidor, y la clase que realizara las funciones del API para el trato de las imagenes, y el tipo de paginación esta incluido en el servidor y el cliente.
+
+ 
+![Diagrama de clses proyecto](/home/allan/Downloads/Datos II.png)
 ***
 
 **Descripción del funcionamiento del algoritmo de paginación**
