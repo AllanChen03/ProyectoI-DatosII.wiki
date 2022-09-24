@@ -23,6 +23,13 @@ El diagrama de clases, precenta un cliente, servidor, y la clase que realizara l
 
 **Descripción del funcionamiento del algoritmo de paginación**
 
+**FIFO**
+
+Este algoritmo es sencillo de implementar, ya que se implementa según van llegando los procesos a una cola de espera en la cual se ejecutaran. Cuando es necesario de elejir se escoge el que lleva mas tiempo en listo.
+Este algoritmo es facil de implementar y solo se necesita de una cola para mantener los procesos ordenados, una vez que pasa de ser usado se coloca al final de la cola.
+
+Algunos conceptos qeu se usan para lal implementación son Bit de validez-Invalidez y Fallo de página.
+
 ***
 
 **Protocolo de comunicación entre cliente y servidor**
