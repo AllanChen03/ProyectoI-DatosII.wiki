@@ -1,8 +1,6 @@
 **Documentación Proyecto I Algoritmo y Estructura de Datos II**
 
-
-**Li Hao Allan Chen Liang-2019049482 / Allan Rubén Prieto Badilla-2021032988**
-
+![](https://github.com/AllanChen03/ProyectoI-DatosII/blob/main/Datos II.png)
 ***
 
 **Descripción del Problema**
