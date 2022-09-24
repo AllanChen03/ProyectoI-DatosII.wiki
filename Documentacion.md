@@ -47,3 +47,31 @@ Para el protocolo de comunicación, el servidor una vez iniciado va a escuchar h
 [DatosII, Sprint I](https://dev.azure.com/Proyecto2DatosI/Datos%20II/_sprints/taskboard/Datos%20II%20Team/Datos%20II/Sprint%201)
 
 ***
+
+**Referencias**
+
+* GeeksforGeeks. (2022, 27 junio). How to Install opencv in C++ on Linux? https://www.geeksforgeeks.org/how-to-install-opencv-in-c-on-linux/
+
+* Doundoulakis, I. (2022, 30 marzo). Split an image array into tiles using numpy | Towards Data Science. Medium. https://towardsdatascience.com/efficiently-splitting-an-image-into-tiles-in-python-using-numpy-d1bf0dd7b6f7
+
+* Problem splitting an image into several pieces - Processing Forum. (s. f.). https://forum.processing.org/one/topic/problem-splitting-an-image-into-several-pieces.html
+
+* How to cut image in four quadrant(equal parts) using Opencv C++. (2015, 18 abril). Stack Overflow. https://stackoverflow.com/questions/29718743/how-to-cut-image-in-four-quadrantequal-parts-using-opencv-c
+
+* Divide an image into blocks using OpenCV in C++. (2020, 1 octubre). https://superkogito.github.io/blog/2020/10/01/divide_image_using_opencv.html
+
+* Cómo Manipular los Píxeles de una Imagen con OpenCV. (2021, 17 noviembre). DataSmarts Español. https://datasmarts.net/es/como-manipular-los-pixeles-de-una-imagen-con-opencv/
+
+* C++ | Client server examples. (s. f.). DevTut. https://devtut.github.io/cpp/client-server-examples.html#hello-tcp-server
+
+* Need help with sending array of integers from client to server. (s. f.). https://cboard.cprogramming.com/c-programming/179673-need-help-sending-array-integers-client-server.html
+
+* GeeksforGeeks. (2022a, marzo 28). Sort an array using socket programming in C. https://www.geeksforgeeks.org/sort-array-using-socket-programming/
+
+* GeeksforGeeks. (2022c, septiembre 19). Socket Programming in C/C++. https://www.geeksforgeeks.org/socket-programming-cc/
+
+* Kalu, D. P. C. (2021, 17 octubre). How to Split an Image into 4 Pieces OpenCV. Neuraspike. https://neuraspike.com/blog/split-and-manipulate-pixels-opencv/
+
+* How to split image into small blocks, process on them and then join all the blocks together again? - OpenCV Q&A Forum. (s. f.).https://answers.opencv.org/question/173852/how-to-split-image-into-small-blocks-process-on-them-and-then-join-all-the-blocks-together-again/
+
+***
